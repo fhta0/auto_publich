@@ -1,0 +1,3 @@
+song,artist,date,title,archetype,status,note
+祝福,张学友,2026-06-04,听完张学友《祝福》，我给二十年没见的同桌写了封信,6,failed_draft_save,脚本误点出“转载文章”弹窗，草稿箱未保存；已从 published.csv 和 archetype_history.csv 回滚
+祝福,张学友,2026-06-04,听完张学友《祝福》，我给二十年没见的同桌写了封信,6,saved_draft,已改用 opencli fill 填充标题和正文，草稿箱确认存在；appmsgid=500555715
